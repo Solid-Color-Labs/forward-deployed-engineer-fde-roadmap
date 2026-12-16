@@ -4,20 +4,20 @@ Tasks are in this week's [issue](../../../issues). Four 1-hour sessions pitched 
 
 You already know variables, loops, OOP, and packages — you don't need intro programming exercises. What you need before Week 1 is **building a real Python application end to end** (`uv`, `pyproject.toml`, `FastAPI`, `pydantic` v2, `httpx`, `pytest`). Sessions 1–3 follow **Corey Schafer** coding live line by line; official library docs and syntax cheat sheets live under **Reference** for lookup while coding.
 
-## 1. 📖 Study — `uv` setup & your first working Python REST API
+## 1. 📖 Study — Java→Python delta, `uv` setup & your first working REST API
 
-**Training budget:** 35 min live code-along + 25 min IDE practice (`= 60 min`)
+**Training budget:** 45 min (10 min Java→Python delta skim + 35 min live code-along) + 15 min IDE practice (`= 60 min`)
 
 ### Training (code-along)
 
+- 📖 [Python for Java Programmers (Chapters 1–7)](https://python.pages.doc.ic.ac.uk/java/lessons/java/01-intro/index.html) (Imperial College, 10 min fast delta skim): quick Java→Python syntax delta (types, variables, lists/slices, dicts, loops, functions — ignore its undergrad 30–40 min chapter estimates)
 - 🎬 [Python Tutorial: UV — A Faster, All-in-One Package Manager](https://www.youtube.com/watch?v=AMdG7IjgSPM&t=343s) (Corey Schafer, 27 min, Apr 2025): watch `5:43–16:30` (11 min) — live `uv init`, `uv add`, `pyproject.toml`, lockfiles, and `uv run`
 - 🎬 [Python FastAPI Tutorial (Part 1): Getting Started — Web App + REST API](https://www.youtube.com/watch?v=7AMjmCTumuo) (Corey Schafer, 24 min, Jan 2026): full watch (24 min) — live code-along initializing a real Python REST API project with `uv`, writing your first routes, and running the app locally
 
-**Hands-on code check (25 min):** Code along inside `modules/python-basics/` — initialize the project with `uv`, run your FastAPI server locally, and hit your first JSON endpoint.
+**Hands-on code check (15 min):** Code along inside `modules/python-basics/` — initialize the project with `uv`, run your FastAPI server locally, and hit your first JSON endpoint.
 
 ### Reference (look up while coding)
 
-- 📖 [Chapters 4–7: sequences, dicts, control flow, functions](https://python.pages.doc.ic.ac.uk/java/lessons/java/04-seq/index.html) (Imperial College, *Python for Java Programmers*): Java→Python syntax lookup only (ignore its undergrad 30–40 min chapter estimates)
 - 📖 [Python tooling for Java developers](https://pydevtools.com/handbook/explanation/python-tooling-for-java-developers/) (pydevtools): Maven → `uv`, JUnit → `pytest`, Checkstyle → `ruff`
 - 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs): `pyproject.toml` and dependency groups
 
