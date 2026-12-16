@@ -6,6 +6,7 @@ It runs from January 4 to April 3, 2027, at five one-hour sessions a week.
 
 - **[ROADMAP.md](ROADMAP.md)**: the 13 weeks and the rules
 - **[Issues](../../issues)**: one per week, with that week's five tasks
+- **[lessons/](lessons/README.md)**: what to read and watch for each session
 - **[log/](log/README.md)**: three lines per session
 - **[GLOSSARY.md](GLOSSARY.md)**: what the terms here mean
 - **[docs/adr/](docs/adr)**: why things are set up this way

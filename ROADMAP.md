@@ -1,21 +1,22 @@
 # Roadmap
 
-Five one-hour sessions a week, for 65 hours in total. The tasks for each week are in its [issue](../../issues).
+Five one-hour sessions a week, for 65 hours in total. The tasks for each week are in its [issue](../../issues), and the study material is in [lessons/](lessons/README.md). Studying happens inside the hour.
 
 | Week | Dates (2027) | Focus | Result |
 |---|---|---|---|
+| 0 | Before Jan 4 | Python basics, six extra sessions | Small tested Python program |
 | 1 | Jan 4–8 | Meet the customer, load practice data | Superstore data in Postgres, call notes |
 | 2 | Jan 11–15 | Define the problem and what "correct" means | One-page problem brief, 20-question golden set |
 | 3 | Jan 18–22 | Build an eval harness | First scores from a local model |
-| 4 | Jan 25–29 | Compare and improve | A model choice backed by numbers |
+| 4 | Jan 25–29 | Agent loop, inference speed, model choice | A model choice backed by numbers |
 | 5 | Feb 1–5 | Start the flagship | Flagship repo, vehicle complaints loaded |
 | 6 | Feb 8–12 | MCP server in Spring AI 2.1 | Tested, read-only data tools |
-| 7 | Feb 15–19 | Evals for the flagship | Baseline score, halfway review |
-| 8 | Feb 22–26 | Embeddings and pgvector | Search by meaning |
-| 9 | Mar 1–5 | Measure the search | Before-and-after scores |
+| 7 | Feb 15–19 | Eval pipeline and tracing | Baseline score, traces, halfway review |
+| 8 | Feb 22–26 | RAG: embeddings and pgvector | Search by meaning |
+| 9 | Mar 1–5 | RAG: measure the search | Before-and-after scores |
 | 10 | Mar 8–12 | The customer changes their mind, add login | New scope, secured server |
 | 11 | Mar 15–19 | Break it on purpose | Audit log, failure notes |
-| 12 | Mar 22–26 | Handover | Runbook, decision records, customer sign-off |
+| 12 | Mar 22–26 | Governance and handover | Runbook, AI risk record, customer sign-off |
 | 13 | Mar 29–Apr 3 | Catch up and review | Retrospective and next steps |
 
 ## The flagship
@@ -73,11 +74,10 @@ Week 13 has a session for redoing the hardest one.
 
 ## Reading and courses
 
+Each session's material is in [lessons/](lessons/README.md). These run through the whole plan:
+
 - *Designing Data-Intensive Applications* by Martin Kleppmann: read the matching chapter before a design session
-- [Redis persistence](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/) and [eviction](https://redis.io/docs/latest/develop/reference/eviction/): for week 4
-- [FDE roadmap on roadmap.sh](https://roadmap.sh/forward-deployed-engineer): a checklist for spotting gaps
+- [FDE roadmap on roadmap.sh](https://roadmap.sh/forward-deployed-engineer): every topic has a verdict in [lessons/topics.md](lessons/topics.md)
 - [The FDE Cookbook](https://github.com/priyankavergadia/fde-cookbook): system design recipes and customer skills
 - [AI Engineer Notebooks](https://github.com/calmrocks/ai-engineer-notebooks): RAG and evals without a framework
-- [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) and [its code](https://github.com/danvega/mcp-coffee-orders)
-- [MCP Security](https://github.com/spring-ai-community/mcp-security): login for Spring AI MCP servers
 - [Claude Certified Architect course](https://www.udemy.com/course/certified-claude-architect-masterclass-2026/): taken alongside this plan, outside the 65 hours
