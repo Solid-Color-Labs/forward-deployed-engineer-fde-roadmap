@@ -35,7 +35,17 @@ Written for a Mac with Apple silicon and 16 GB of memory. You need [Homebrew](ht
    sdk version
    ```
 
-2. From this folder, install the Java version listed in `.sdkmanrc`.
+2. Clone this repo and go into it. Run every later step from this folder.
+
+   ```bash
+   git clone https://github.com/Solid-Color-Labs/forward-deployed-engineer-fde-roadmap.git ~/code/forward-deployed-engineer-fde-roadmap
+   ```
+
+   ```bash
+   cd ~/code/forward-deployed-engineer-fde-roadmap
+   ```
+
+   Then install the Java version listed in `.sdkmanrc`.
 
    ```bash
    sdk env install
