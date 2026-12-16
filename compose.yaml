@@ -1,0 +1,14 @@
+# Local practice database. Only reachable from this machine.
+services:
+  db:
+    image: pgvector/pgvector:pg19-trixie
+    environment:
+      POSTGRES_USER: fde
+      POSTGRES_PASSWORD: local-only
+      POSTGRES_DB: fde
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - db:/var/lib/postgresql
+volumes:
+  db:
