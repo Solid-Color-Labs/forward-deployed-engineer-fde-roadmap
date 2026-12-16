@@ -27,10 +27,21 @@ An MCP server that answers questions about vehicle safety complaints and recalls
 | | Sessions | What it means |
 |---|---|---|
 | ✋ By hand | 2 | No agent, chat or AI autocomplete. Docs are fine, and AI may review afterwards. |
+| ✏️ Design | in place of one hand session | 45 minutes designing a system on paper with no AI, then 15 minutes writing one page: the choices, the trade-offs, what breaks first. |
 | 🤖 Agentic | 2 | I write the spec, the agent builds, and I review every line. |
 | 🔍 Trace | 1 | I follow one piece of agent-written code end to end, then write up the week. |
 
 In three of the weeks, a 💬 customer conversation replaces one agentic session.
+
+## System design practice
+
+| Week | Topic |
+|---|---|
+| 3 | Caching and stale data |
+| 4 | Running Redis: memory limits, eviction, saving to disk, recovery |
+| 6 | Replication, consistency and transaction isolation |
+| 8 | Indexes and query plans, as part of the pgvector work |
+| 12 | One full design: load, caching, partitioning, failure and cost |
 
 ## Rules
 
@@ -41,6 +52,8 @@ In three of the weeks, a 💬 customer conversation replaces one agentic session
 
 ## Reading and courses
 
+- *Designing Data-Intensive Applications* by Martin Kleppmann: read the matching chapter before a design session
+- [Redis persistence](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/) and [eviction](https://redis.io/docs/latest/develop/reference/eviction/): for week 4
 - [FDE roadmap on roadmap.sh](https://roadmap.sh/forward-deployed-engineer): a checklist for spotting gaps
 - [The FDE Cookbook](https://github.com/priyankavergadia/fde-cookbook): system design recipes and customer skills
 - [AI Engineer Notebooks](https://github.com/calmrocks/ai-engineer-notebooks): RAG and evals without a framework

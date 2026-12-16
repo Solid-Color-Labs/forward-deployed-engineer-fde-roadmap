@@ -12,6 +12,10 @@ _Avoid_: study time, block
 A session where code is written with no agent, chat or AI autocomplete. Docs are allowed, and AI may review the result afterwards.
 _Avoid_: manual coding, no-AI day
 
+**Design session**:
+A hand session spent designing a system on paper instead of writing code. It ends with one written page.
+_Avoid_: whiteboarding, architecture review
+
 **Trace**:
 Following one path through agent-written code, from input to result, slowly enough to explain every step.
 _Avoid_: review, skim
