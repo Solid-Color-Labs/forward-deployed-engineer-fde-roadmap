@@ -43,6 +43,27 @@ In three of the weeks, a 💬 customer conversation replaces one agentic session
 | 8 | Indexes and query plans, as part of the pgvector work |
 | 12 | One full design: load, caching, partitioning, failure and cost |
 
+## Weekly Python problem (optional)
+
+One 30-minute problem a week, on top of the five sessions. Try it for 20 minutes without AI. If stuck, read a solution, close it, and write it again from memory. In a bad week, skip it.
+
+| Week | Pattern | Problem |
+|---|---|---|
+| 1 | Hash maps | Group words that are anagrams of each other |
+| 2 | Two pointers | Find two numbers in a sorted list that add up to a target |
+| 3 | Sliding window | Find the longest stretch of a string with no repeated characters |
+| 4 | Binary search | Find the first failing item in a sorted list |
+| 5 | Stacks | Check that brackets match, and report where the mistake is |
+| 6 | Linked lists | Reverse a linked list |
+| 7 | Trees | Find the depth of a binary tree |
+| 8 | Depth-first search | Count the islands in a grid |
+| 9 | Heaps | Merge several sorted lists into one |
+| 10 | Intervals | Merge overlapping time ranges |
+| 11 | Backtracking | List every subset of a set |
+| 12 | Dynamic programming | Make an amount with the fewest coins |
+
+Week 13 has a session for redoing the hardest one.
+
 ## Rules
 
 - **Evals come before features.** If I can't measure a change, I don't make it.
