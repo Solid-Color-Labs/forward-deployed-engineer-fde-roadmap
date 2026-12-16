@@ -17,10 +17,22 @@ Two sessions a week are written by hand, with no AI at all. I use agents for muc
 
 Written for a Mac with Apple silicon and 16 GB of memory. You need [Homebrew](https://brew.sh) and [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
-1. Install [SDKMAN](https://sdkman.io/install), then open a new terminal.
+1. Install [SDKMAN](https://sdkman.io/install). It needs Bash 4 or newer and macOS ships 3.2, so install a current Bash first. Your own shell stays the same.
 
    ```bash
-   curl -s "https://get.sdkman.io" | bash
+   brew install bash
+   ```
+
+   Run the installer with the new Bash by its full path. Plain `bash` can still start the old one.
+
+   ```bash
+   curl -s "https://get.sdkman.io" | "$(brew --prefix)/bin/bash"
+   ```
+
+   Open a new terminal, then check that this prints a version:
+
+   ```bash
+   sdk version
    ```
 
 2. From this folder, install the Java version listed in `.sdkmanrc`.
