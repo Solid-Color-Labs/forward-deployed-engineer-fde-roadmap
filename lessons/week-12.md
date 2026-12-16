@@ -29,16 +29,13 @@ If you want more:
 
 - 📖 [Readout template](https://github.com/priyankavergadia/fde-cookbook/blob/main/03-soft-skills/templates/readout.md) (The FDE Cookbook)
 
-If you want more:
-
-- 🎬 [The FDE Playbook for AI Startups](https://www.youtube.com/watch?v=Zyw-YA0k3xo) (Bob McGrew, Y Combinator)
-
 ## 5. Trace: AI governance
 
-- 🎬 [Mastering AI Risk: NIST's Risk Management Framework Explained](https://www.youtube.com/watch?v=0oeD2Wf25wY) (IBM Technology)
+- 🎬 [Mastering AI Risk: NIST's Risk Management Framework Explained](https://www.youtube.com/watch?v=0oeD2Wf25wY) (IBM Technology, 8 min): version 1.0; a 2.0 draft is out for comment and keeps the four functions
 - 📖 [AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/) (NIST): the four functions: govern, map, measure, manage
 
 If you want more:
 
+- 🎬 [NIST AI RMF 2.0 Draft: What Changed](https://www.youtube.com/watch?v=ZARCr7bjRXA) (Obi Ogbanufe, 13 min): the draft from December 2026
 - 📖 [AI governance best practices](https://www.databricks.com/blog/ai-governance-best-practices-how-build-responsible-and-effective-ai-programs) (Databricks, 15 min)
 - 📖 [Generative AI profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) (NIST)

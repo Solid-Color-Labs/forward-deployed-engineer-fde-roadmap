@@ -13,7 +13,7 @@ If you want more:
 ## 2. Java
 
 - 📖 [pgvector](https://github.com/pgvector/pgvector) (pgvector): "Querying" and "Indexing"
-- 🎬 [Vector Database Search: HNSW Algorithm Explained](https://www.youtube.com/watch?v=cZyTZ-EMskI) (Redis, 13 min)
+- 🎬 [Vector Databases Explained](https://www.youtube.com/watch?v=Fq73E8DQprc) (Hello Interview, 24 min): exact and approximate search, HNSW, filters and pgvector
 
 If you want more:
 
@@ -31,11 +31,11 @@ If you want more:
 
 ## 4. Agentic: search tool
 
-- 🎬 [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) (IBM Technology, 6 min)
+- 🎬 [Are Vector Databases Still Needed?](https://www.youtube.com/watch?v=rXFV1ivDe6c) (IBM Technology, 10 min): RAG, and when to search by meaning or by keyword
 
 If you want more:
 
-- 🎬 [Getting started with RAG in Java and Spring AI](https://www.youtube.com/watch?v=4-rG2qsTrAs) (Dan Vega, 30 min): from 2024: good for the ideas, but the API has changed
+- 🎬 [Production-worthy AI with Spring AI, MCP, and Spring Security](https://www.youtube.com/watch?v=Mpd1740f2Vs) (Coffee + Software): watch 2:00 to 11:00, RAG with Spring AI and pgvector
 
 ## 5. Trace
 

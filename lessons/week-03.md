@@ -8,7 +8,7 @@ Tasks are in this week's [issue](../../../issues). Study is part of the hour, so
 
 If you want more:
 
-- 🎬 [Caching, the same material as a video](https://www.youtube.com/watch?v=1NngTUYPdpI) (Hello Interview, 30 min)
+- 🎬 [Caching Was HARD Until I Learned These 17 Concepts](https://www.youtube.com/watch?v=zgMYBhenPOI) (System Design School, 10 min): stale data, and what happens when a popular key expires
 
 ## 2. Python
 
@@ -30,4 +30,4 @@ If you want more:
 
 ## 5. Trace
 
-- 🎬 [Error Analysis: The Highest ROI Technique In AI Engineering](https://www.youtube.com/watch?v=e2i6JbU2R-s) (Hamel Husain, 12 min)
+- 🎬 [How to Know If Your AI Agent Is Any Good](https://www.youtube.com/watch?v=SHMCGrNJJGc) (Laurie Voss, AI Engineer): watch 36:00 to 50:00, reading runs and sorting the failures

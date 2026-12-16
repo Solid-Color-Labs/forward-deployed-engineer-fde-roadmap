@@ -13,12 +13,12 @@ If you want more:
 
 ## 2. Customer
 
-- 🎬 [Forward Deployed Engineering 101](https://www.youtube.com/watch?v=KwhgfwOSToQ) (Kevin Bai, AI Engineer)
+- 🎬 [Forward Deployed Engineering 101](https://www.youtube.com/watch?v=KwhgfwOSToQ) (Kevin Bai, AI Engineer, 17 min): the talk ends at 12:00, then questions
 - 📓 [Scoping and discovery](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/11-customer-craft/01-scoping-and-discovery.ipynb) (AI Engineer Notebooks)
 
 If you want more:
 
-- 🎬 [How to talk to customers](https://www.youtube.com/watch?v=FG1Fa-t4AEQ) (Rob Fitzpatrick, author of The Mom Test, 67 min)
+- 🎬 [If your interviews feel irrelevant, your prep was weak](https://www.youtube.com/watch?v=JWKHXzNrLo8) (Rob Fitzpatrick, author of The Mom Test, 3 min): decide what you want to learn before you talk to a customer
 - 📖 [Notes on The Mom Test](https://mtlynch.io/book-reports/the-mom-test/) (Michael Lynch, 8 min)
 
 ## 3. Java

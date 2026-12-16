@@ -23,16 +23,13 @@ If you want more:
 If you want more:
 
 - 📓 [Tool design](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/05-agents/02-tool-design.ipynb) (AI Engineer Notebooks): four before-and-after pairs
+- 🎬 [Why We Deleted Our MCP Server and Rebuilt It](https://www.youtube.com/watch?v=jJQoVkd5yLg) (Abhi Arya, AI Engineer, 16 min): why one tool per endpoint failed
 - 🎬 [Which MCP Transport Should You Pick?](https://www.youtube.com/watch?v=CVXs2DMn--8) (Dan Vega, 1 min)
 
 ## 4. Agentic: tests and connection
 
 - 📖 [Testcontainers](https://docs.spring.io/spring-boot/reference/testing/testcontainers.html) (Spring Boot docs)
 - 📖 [Connect Claude Code to tools with MCP](https://code.claude.com/docs/en/mcp) (Claude Code docs): adding a local server
-
-If you want more:
-
-- 🎬 [Spring Boot Testcontainers](https://www.youtube.com/watch?v=erp-7MCK5BU) (Dan Vega, 33 min): from 2023, so check names against the docs
 
 ## 5. Trace
 

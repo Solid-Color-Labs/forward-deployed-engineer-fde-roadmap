@@ -21,15 +21,16 @@ If you want more:
 If you want more:
 
 - 📖 [Automated regression testing](https://roadmap.sh/ai-engineer/automated-regression-testing) (roadmap.sh, 19 min)
-- 🎬 [Large Language Model Operations (LLMOps) Explained](https://www.youtube.com/watch?v=cvPEiPt7HXo) (IBM Technology): where evals and monitoring fit in MLOps
+- 🎬 [Evals for High-Stakes AI Agents](https://www.youtube.com/watch?v=obfPzbapMIM) (Langfuse, AI Engineer): watch 20:00 to 39:00, from a question set to a check that runs on every change
 
 ## 4. Agentic: tracing
 
-- 🎬 [Spring Tips: Spring AI Observability](https://www.youtube.com/watch?v=afU8cK0pnpY) (SpringDeveloper)
+- 🎬 [Spring Boot 4 OpenTelemetry](https://www.youtube.com/watch?v=6_Y41z7OIv8) (Dan Vega, 22 min): the starter, and traces in Grafana
 - 📖 [Observability](https://docs.spring.io/spring-ai/reference/observability/index.html) (Spring AI docs): "Tool calling"
 
 If you want more:
 
+- 🎬 [Spring AI 2.0: Custom Advisors for Tool & Token Logging](https://www.youtube.com/watch?v=WNJFR-_N9bc) (Dan Vega, 32 min): see which tools the model calls and what they cost
 - 📖 [Grafana's all-in-one OpenTelemetry image](https://grafana.com/docs/opentelemetry/docker-lgtm/) (Grafana docs): one container, which suits 16 GB
 - 📖 [Spring AI observability with Langfuse](https://www.thomasvitale.com/spring-ai-observability-langfuse-arconia/) (Thomas Vitale, 11 min): built for AI traces, but Langfuse runs several containers
 

@@ -20,12 +20,18 @@ Nothing new to study. Use the full hour.
 
 If you want more:
 
+- 🎬 [How to Evaluate Agent Retrieval](https://www.youtube.com/watch?v=hzWv-apa4k4) (Hamel Husain with two Glean engineers): watch 3:00 to 14:00, building the question set and choosing metrics
 - 📖 [RAG evaluation](https://huggingface.co/learn/cookbook/en/rag_evaluation) (Hugging Face, 17 min)
 
 ## 4. Agentic: improve
 
 - 📖 [Contextual retrieval](https://www.anthropic.com/engineering/contextual-retrieval) (Anthropic, 10 min)
 - 📖 [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (Anthropic, 14 min)
+
+If you want more:
+
+- 🎬 [Advanced RAG Crash Course](https://www.youtube.com/watch?v=UrqpEhTr8Ow) (NeuralNine): watch 16:00 to 27:00, adding context to chunks and reranking, in Python
+- 🎬 [Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I) (IBM Technology, 10 min)
 
 ## 5. Trace
 

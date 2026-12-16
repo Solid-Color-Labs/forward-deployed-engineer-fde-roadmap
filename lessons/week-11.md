@@ -28,6 +28,7 @@ Nothing new to study. Use the full hour.
 
 If you want more:
 
+- 🎬 [Real AI Agent Attacks and What Would Have Stopped Them](https://www.youtube.com/watch?v=5O6jLtoeKrg) (Andrey Rybka, AI Engineer, 15 min)
 - 📖 [Design patterns for securing LLM agents](https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/) (Simon Willison, 9 min)
 - 📓 [Reliability and fallbacks](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/08-operations/02-reliability-and-fallbacks.ipynb) (AI Engineer Notebooks)
 

@@ -40,7 +40,7 @@ If you want more:
 ## 4. Classes, dataclasses and type hints
 
 - 📖 [Chapter 8: object-oriented programming](https://python.pages.doc.ic.ac.uk/java/lessons/java/08-oop/index.html) (Imperial College)
-- 🎬 [Python dataclasses will save you hours](https://www.youtube.com/watch?v=vBH6GRJ1REM) (mCoding, 8 min): the closest thing to a Java record
+- 🎬 [Better Python Code: Ditch the Dictionaries](https://www.youtube.com/watch?v=lM7zWJRrRtg) (ArjanCodes, 20 min): the first 5 minutes cover dataclasses, the closest thing to a Java record
 - ⌨️ [Ellen's Alien Game](https://exercism.org/tracks/python/exercises/ellens-alien-game): classes
 
 If you want more:
@@ -65,5 +65,4 @@ If you want more:
 
 If you want more:
 
-- 🎬 [Please Learn How To Write Tests in Python](https://www.youtube.com/watch?v=EgpLj86ZHFQ) (Tech With Tim, 33 min)
-- 🎬 [How to Write Great Unit Tests in Python](https://www.youtube.com/watch?v=EIV_ixKGPmc) (ArjanCodes, 22 min)
+- 🎬 [Learn Python Testing in 15 minutes](https://www.youtube.com/watch?v=69ZNyVeJ6ik) (Indently, 15 min): pytest starts at 6:30, so you can skip the unittest part

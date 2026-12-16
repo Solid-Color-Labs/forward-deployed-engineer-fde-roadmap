@@ -4,7 +4,7 @@ Tasks are in this week's [issue](../../../issues). Study is part of the hour, so
 
 ## 1. Redis operations
 
-- 🎬 [Understanding Redis Persistence: AOF and RDB with Docker](https://www.youtube.com/watch?v=1pfvz24BAUs) (Raphael De Lio, 19 min)
+- 🎬 [Understanding Redis Persistence: AOF and RDB with Docker](https://www.youtube.com/watch?v=1pfvz24BAUs) (Raphael De Lio, 19 min): from 2022; since Redis 7 the AOF is a folder of files, not one file
 - 📖 [Key eviction](https://redis.io/docs/latest/develop/reference/eviction/) (Redis docs)
 
 If you want more:
@@ -25,17 +25,21 @@ If you want more:
 
 ## 3. Agentic: compare models
 
-- 🎬 [How to Choose Large Language Models](https://www.youtube.com/watch?v=pYax2rupKEY) (IBM Technology)
+Nothing new to study. Use the full hour.
+
+If you want more:
+
+- 🎬 [How to Use AI Benchmarks to Choose a Model](https://www.youtube.com/watch?v=U_lvjXwg19g) (Hamel Husain and Florian Brand): watch 1:20:00 to 1:23:30, why one run isn't enough to rank models
 
 ## 4. Agentic: inference optimization
 
 - 📓 [Inference performance](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/09-serving-inference/02-inference-performance.ipynb) (AI Engineer Notebooks): batching, KV cache, quantization
-- 🎬 [Optimize Your AI: Quantization Explained](https://www.youtube.com/watch?v=K75j8MkwgJ0) (Matt Williams): uses Ollama
+- 🎬 [What Is LLM Inference?](https://www.youtube.com/watch?v=615-yWyS1n0) (IBM Technology, 7 min): what happens before and after the first token
+- 🎬 [Optimize Your AI: Quantization Explained](https://www.youtube.com/watch?v=K75j8MkwgJ0) (Matt Williams, 12 min): uses Ollama; from 2024, so check the default context length in the docs
 
 If you want more:
 
 - 📖 [Context length](https://docs.ollama.com/context-length) (Ollama docs)
-- 🎬 [How KV Cache Speeds Up LLMs](https://www.youtube.com/watch?v=o0gkdZBtwEg) (IBM Technology)
 - 📖 [Mastering LLM techniques: inference optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/) (NVIDIA, 23 min): from 2023; the ideas still apply
 
 ## 5. Trace

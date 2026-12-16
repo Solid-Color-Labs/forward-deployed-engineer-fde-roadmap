@@ -29,7 +29,8 @@ If you want more:
 
 If you want more:
 
-- 🎬 [Production-worthy AI with Spring AI, MCP, and Spring Security](https://www.youtube.com/watch?v=Mpd1740f2Vs) (Coffee + Software, 34 min)
+- 🎬 [New in Spring Security 7](https://www.youtube.com/watch?v=zO-bktrLju8) (Daniel Garnier, Spring I/O): watch 40:00 to 45:00, the MCP login flow step by step
+- 🎬 [Dynamic Client Registration with Spring AI MCP Security](https://www.youtube.com/watch?v=aGSjjnvEZF4) (Coffee + Software, 9 min): a server, a client and login on Spring AI 2.1
 - 📖 [Understanding authorization in MCP](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization) (MCP docs, 27 min)
 
 ## 5. Trace

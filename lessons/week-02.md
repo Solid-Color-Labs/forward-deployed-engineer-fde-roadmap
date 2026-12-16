@@ -14,7 +14,7 @@ Tasks are in this week's [issue](../../../issues). Study is part of the hour, so
 
 If you want more:
 
-- 🎬 [What is the difference between JDBC Client and Spring Data JDBC?](https://www.youtube.com/watch?v=qLDrfebeXS0) (Dan Vega, 28 min)
+- 🎬 [What is the difference between JDBC Client and Spring Data JDBC?](https://www.youtube.com/watch?v=qLDrfebeXS0) (Dan Vega, 28 min): from 2023, on Spring Boot 3.2; good for the comparison
 
 ## 3. Agentic: golden set
 
