@@ -1,19 +1,34 @@
 # Lessons
 
-One study list per week. Each session has a short list to start with, and sometimes a longer one for going deeper.
+One study list per week. Each session fits strictly inside its 1-hour budget, with deep dives separated into "If you have extra time".
+
+## Session time budgets
+
+- **📖 Study session** (entering a brand-new domain): **≤ 45 minutes** of curated reading/video plus **15–20 minutes** running or tweaking a guided example. No expectation to build from scratch yet.
+- **✋ Hand, 🤖 Agentic, ✏️ Design, and 🔍 Trace sessions**: **≤ 10 minutes** of required reference prep (or zero when preceded by a `Study session`), leaving 50+ minutes to build, design, or trace.
+
+## Resource icons
 
 | Icon | Meaning |
 |---|---|
-| 🎬 | Video |
+| 🎬 | Video (verified runtime and watch timestamps) |
 | 📖 | Reading |
 | 📓 | Notebook with exercises |
 | ⌨️ | Coding exercise |
 
 Reading times are estimates from the word count. Pages without a time are reference docs: read the named part, not the whole page.
 
+## Optional tracks
+
+Extra tracks live in [optional/](optional/) outside the 65 core hours:
+
+- [optional/leetcode-python.md](optional/leetcode-python.md) — weekly 30-minute Python LeetCode-style drills
+- [optional/spring-ai-mcp.md](optional/spring-ai-mcp.md) — Spring AI 2.1 MCP server comparison
+- [optional/backend-system-design.md](optional/backend-system-design.md) — senior backend system design checklist
+
 ## How I picked
 
-Every topic on [roadmap.sh's FDE roadmap](https://roadmap.sh/forward-deployed-engineer) has a verdict in [topics.md](topics.md). For the ones worth learning, I chose official docs, people known for the subject, and material with exercises over general introductions. Everything here is free.
+Every topic on [roadmap.sh's FDE roadmap](https://roadmap.sh/forward-deployed-engineer) has a verdict in [topics.md](topics.md). For the ones worth learning, I chose official docs, people known for the subject, and material with exercises over general introductions. Everything linked in the core lessons is free (optional tracks note any paid books like DDIA).
 
 ## Running the notebooks locally
 

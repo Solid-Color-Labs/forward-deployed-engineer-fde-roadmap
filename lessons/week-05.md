@@ -1,34 +1,41 @@
 # Week 5: Start the flagship
 
-Tasks are in this week's [issue](../../../issues). Study is part of the hour, so start with the first list and stop when you know enough to begin.
+Tasks are in this week's [issue](../../../issues). Every session fits inside one hour — start with the required prep (≤ 10 minutes) and leave deep dives for extra time.
 
-## 1. Python
+## 1. ✋ Hand: NHTSA API client (`httpx`)
 
-- 📖 [QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs): like Spring's RestClient; read "Timeouts" and "Exceptions"
+_Prep: 8 min (≤ 10 min). Write the fetch client from scratch with no AI generation or autocomplete._
 
-## 2. Java: first MCP server
+- 📖 [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs, 8 min): read "Timeouts" and "Exceptions" — like Spring's `RestClient`
 
-- 🎬 [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) (Dan Vega, 21 min): build along
-- 📖 [Coffee orders code](https://github.com/danvega/mcp-coffee-orders) (Dan Vega)
+## 2. ✋ Hand: Postgres schema & `psycopg3 COPY` bulk loader
 
-If you want more:
+_Prep: 8 min (≤ 10 min). Write the schema and `COPY` loader from scratch._
 
-- 📖 [What is MCP?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) (MCP docs, 2 min)
-- 🎬 [Every App Should Have an MCP Server](https://www.youtube.com/watch?v=Qmq0z5vYQFc) (Dan Vega, 16 min)
-- 📖 [MCP server annotations](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-annotations-server.html) (Spring AI docs)
+- 📖 [COPY](https://www.psycopg.org/psycopg3/docs/basic/copy.html) (psycopg3 docs, 8 min): fast bulk loading into Postgres with `copy()`
 
-## 3. Agentic: flagship repo
+## 3. 🤖 Agentic: flagship repo scaffold & local Postgres
 
-- 📖 [Getting started](https://docs.spring.io/spring-ai/reference/getting-started.html) (Spring AI docs, 4 min)
+_Prep: 6 min (≤ 10 min). Write the spec for the standalone Python flagship repo (`uv` + Postgres/`pgvector` Compose), let the agent build, and review every line._
 
-If you want more:
+- 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs, 6 min): `pyproject.toml`, `uv.lock`, and package layout
 
-- 📖 [Spring AI examples](https://github.com/spring-projects/spring-ai-examples) (Spring)
+If you have extra time:
 
-## 4. Agentic: load the data
+- 📖 [Official Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) (MCP GitHub): skim repo layout and `uv add "mcp[cli]"`
 
-- 📖 [COPY](https://www.psycopg.org/psycopg3/docs/basic/copy.html) (psycopg docs): fast bulk loading
+## 4. 🤖 Agentic: full NHTSA complaints & recalls pipeline
 
-## 5. Trace
+_Prep: 8 min (≤ 10 min). Load NHTSA complaints and recalls via `psycopg3 COPY` and check key query plans._
 
-Nothing new to study. Use the full hour.
+- 📖 [Using `EXPLAIN`](https://www.postgresql.org/docs/current/using-explain.html) (PostgreSQL docs, 8 min): read "EXPLAIN Basics" to verify indexes on make, model, year, and component
+
+If you have extra time:
+
+- 📖 [Passing parameters to SQL queries](https://www.psycopg.org/psycopg3/docs/basic/params.html) (psycopg3 docs, 6 min): server-side binding and safe SQL composition
+
+## 5. 🔍 Trace: end-to-end NHTSA ingestion
+
+_Prep: 0 min. Use the full hour._
+
+Nothing new to study. Trace one NHTSA vehicle fetch → normalization → `psycopg3 COPY` load → `EXPLAIN` query plan end to end, then write up the week.
