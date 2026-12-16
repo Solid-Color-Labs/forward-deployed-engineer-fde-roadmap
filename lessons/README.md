@@ -28,7 +28,7 @@ Extra tracks live in [optional/](optional/) outside the 65 core hours:
 
 ## How I picked
 
-Every topic on [roadmap.sh's FDE roadmap](https://roadmap.sh/forward-deployed-engineer) has a verdict in [topics.md](topics.md). For the ones worth learning, I chose official docs, people known for the subject, and material with exercises over general introductions. Everything here is free.
+Every topic on [roadmap.sh's FDE roadmap](https://roadmap.sh/forward-deployed-engineer) has a verdict in [topics.md](topics.md). For the ones worth learning, I chose official docs, people known for the subject, and material with exercises over general introductions. Everything linked in the core lessons is free (optional tracks note any paid books like DDIA).
 
 ## Running the notebooks locally
 

@@ -65,7 +65,7 @@ How Spring Security 7 and the Spring AI MCP Security project implement OAuth2 re
 - 📖 [Spring AI MCP security](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-security.html) (Spring AI docs, 10 min)
 - 📖 [MCP Security library](https://github.com/spring-ai-community/mcp-security) (Spring AI Community): OAuth2 authorization/resource server starters for MCP
 - 🎬 [Dynamic Client Registration with Spring AI MCP Security](https://www.youtube.com/watch?v=aGSjjnvEZF4) (Coffee + Software, 10 min, Dec 2026): full watch — MCP server, client, and DCR on Spring AI 2.1
-- 🎬 [New in Spring Security 7](https://www.youtube.com/watch?v=zO-bktrLju8) (Daniel Garnier, Spring I/O, Jun 2026): watch `40:10–46:00` for the live MCP Security demo (optionally `32:30–40:10` for the OAuth2 resource-server discovery flow)
+- 🎬 [New in Spring Security 7](https://www.youtube.com/watch?v=zO-bktrLju8) (Daniel Garnier, Spring I/O, 47 min, Jun 2026): watch `40:10–46:00` for the live MCP Security demo (optionally `32:30–40:10` for the OAuth2 resource-server discovery flow)
 - 🎬 [Build Real Guardrails for Your Spring AI App](https://www.youtube.com/watch?v=EZ6Uh1-8Ui4) (Dan Vega, 24 min, Jul 2026): watch `7:30–22:30` — why `SafeGuardAdvisor` alone is bypassable, custom secret-leak input rail, PII masking advisor, and the logger-ordering trap
 
 ## Optional comparison exercise (1–2 hours, if you want hands-on Java proof)

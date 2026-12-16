@@ -34,7 +34,7 @@ _Study: 36 min (≤ 45 min) + 20–24 min guided example. Learn local OpenInfere
 - 📖 [Ollama tracing with OpenInference](https://arize.com/docs/phoenix/integrations/llm-providers/ollama/ollama-tracing) (Arize Phoenix docs, 8 min): `openinference-instrumentation-ollama` for local chat, tool calls, and token counts
 - 🎬 [Tracing MCP Clients & Servers: How-To](https://www.youtube.com/watch?v=dhK2pWQdGjk) (Arize AI, 10 min): propagating OpenInference trace context across MCP client and server boundaries into one unified trace
 
-Guided example (20–24 min): start local Phoenix (`uvx arize-phoenix serve`), run the minimal `OllamaInstrumentor` snippet against local `qwen3.5:4b`, and inspect the captured spans at `http://localhost:6006`.
+Guided example (20–24 min): start local Phoenix (`uvx --from arize-phoenix phoenix serve`), run the minimal `OllamaInstrumentor` snippet against local `qwen3.5:4b`, and inspect the captured spans at `http://localhost:6006`.
 
 If you have extra time:
 

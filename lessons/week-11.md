@@ -11,7 +11,7 @@ Total study: **33 min** reading/watching + **20 min** running and tweaking the n
 - 📖 [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (OWASP, 10 min): skim ASI01–ASI06 (goal hijack, tool misuse, privilege abuse, MCP supply chain, context poisoning)
 - 📓 [Prompt injection and the trust boundary](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/07-security/01-prompt-injection-and-trust.ipynb) (AI Engineer Notebooks, 20 min hands-on): run locally against Ollama and tweak one injection payload to observe where the trust boundary fails
 
-If you want more:
+If you have extra time:
 
 - 📖 [LLM01: prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) (OWASP, 7 min)
 
@@ -19,7 +19,7 @@ If you want more:
 
 - 📖 [Logging cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) (OWASP, 8 min): read "Which events to log" and "Data to exclude" before writing your Python audit logger and PII redaction filter from scratch
 
-If you want more:
+If you have extra time:
 
 - 📖 [Logging HOWTO](https://docs.python.org/3/howto/logging.html) (Python docs): custom `Filter` and structured `Formatter` patterns in stdlib `logging`
 
@@ -31,7 +31,7 @@ Nothing new to study (0 min). Use the full hour to ship the Week 10 scope change
 
 - 📖 Revisit your Week 10 security design and Week 11 Study notes (5 min) to select 5–10 adversarial prompts (direct/indirect prompt injection, scope escalation, malformed tool arguments) to run as automated `pytest` failure tests against your local Ollama + FastMCP server
 
-If you want more:
+If you have extra time:
 
 - 📓 [Reliability and fallbacks](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/08-operations/02-reliability-and-fallbacks.ipynb) (AI Engineer Notebooks): run locally with Ollama (`qwen3.5:4b`) to test graceful degradation patterns
 

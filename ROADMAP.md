@@ -37,7 +37,7 @@ The 65 core hours are spent strictly on genuine FDE gaps rather than repeating 1
 |---|---|---|
 | 📖 Study | 1 when entering a new domain | ≤ 45 minutes of curated reading/video plus 15–20 minutes running or tweaking a guided example. No pressure to build from scratch yet. |
 | ✋ Hand | 1–2 | Written from scratch with no agent, chat or AI autocomplete (≤ 10 minutes prep). Docs are fine, and AI may review afterwards. |
-| ✏️ Design | in place of one hand session | 45 minutes designing an FDE/AI system on paper with no AI, then 15 minutes writing one page: the choices, the trade-offs, what breaks first. |
+| ✏️ Design | in place of one hand session | Up to 10 minutes of prep, 35–45 minutes designing an FDE/AI system on paper with no AI, then 15 minutes writing one page: the choices, the trade-offs, what breaks first. |
 | 🤖 Agentic | 1–2 | I write the spec, the agent builds, and I review every line. |
 | 🔍 Trace | 1 | I follow one piece of agent-written code end to end, then write up the week. |
 

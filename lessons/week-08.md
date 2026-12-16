@@ -20,7 +20,7 @@ If you have extra time:
 
 ## 2. ✏️ Design: RAG, hybrid retrieval, and pgvector query plans
 
-*Prep: 10 min. Then 45 min designing on paper with no AI, and 15 min writing a one-page summary (choices, trade-offs, what breaks first).*
+*Prep: 10 min. Then 35 min designing on paper with no AI, and 15 min writing a one-page summary (choices, trade-offs, what breaks first).*
 
 Design the NHTSA complaint retrieval architecture: chunking boundaries for complaint narratives, exact scan vs. HNSW vs. IVFFlat, metadata filtering (`make`, `model_year`, `component`) without post-filtering starvation, hybrid keyword + vector retrieval, and how you verify index usage with `EXPLAIN (ANALYZE, BUFFERS)`.
 
