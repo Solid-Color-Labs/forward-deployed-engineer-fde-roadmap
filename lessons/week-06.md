@@ -4,15 +4,14 @@ Tasks are in this week's [issue](../../../issues). Session 1 is a dedicated code
 
 ## 1. 📖 Study — MCP protocol, transports & Python FastMCP
 
-**Training budget:** 43 min (8 min protocol overview + 25 min live code-along + 10 min runnable SDK examples) + 17 min hands-on code check (`= 60 min`)
+**Training budget:** 33 min (8 min protocol overview + 25 min live code-along) + 27 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [How Model Context Protocol (MCP) actually works](https://www.youtube.com/watch?v=cGuyrANVi4A) (Google Cloud Tech, 8 min, Jun 2026): full watch (8 min) — host/client/server split and tools vs. resources vs. prompts
 - 🎬 [Python + MCP: Building MCP servers with FastMCP](https://www.youtube.com/watch?v=_mUuhOwv9PY&t=1083s) (Microsoft Reactor, 63 min, Dec 2025): code along `18:03–42:52` (25 min) — live Python FastMCP server authoring (`@mcp.tool`, `@mcp.resource`, `@mcp.prompt`, and `stdio` vs. Streamable HTTP transports)
-- ⌨️ [Official Python MCP SDK: `examples/servers`](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers) (MCP GitHub, 10 min code walkthrough): inspect the runnable server examples (`simple-tool/` and server layout) to see official SDK idioms and `stdio` logging discipline
 
-**Hands-on code check (17 min):** Initialize a minimal FastMCP server locally (`uv add "mcp[cli]"`), write one typed `@mcp.tool` returning structured data, launch it with `uv run mcp dev`, and invoke the tool once in MCP Inspector.
+**Hands-on code check (27 min):** Initialize a minimal FastMCP server locally (`uv add "mcp[cli]"`), compare your code with [`examples/servers/simple-tool`](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers), write one typed `@mcp.tool` returning structured data, launch it with `uv run mcp dev`, and invoke the tool once in MCP Inspector.
 
 ### Reference (look up while coding)
 

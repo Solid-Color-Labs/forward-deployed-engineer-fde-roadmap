@@ -43,13 +43,16 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 - 📖 [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (OWASP): ASI01–ASI10 risk taxonomy to check your one-page design against
 
-## 4. 🤖 Agentic — Python MCP authorization & OAuth
+## 4. 📖 Study & 🤖 Agentic — Python MCP authorization & OAuth
 
-**Prep:** `10 min` · **Build & review:** `50 min`
+**Training budget:** 30 min (20 min OAuth walkthrough + 10 min runnable `simple-auth` code) + 30 min hands-on wiring & tests (`= 60 min`)
 
 ### Training (code-along)
 
-- ⌨️ [MCP Python SDK `simple-auth` example](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers/simple-auth) (Model Context Protocol, 10 min code walkthrough): clone and inspect `mcp_simple_auth/` (`token_verifier.py` and `server.py`) to see a real runnable Python MCP resource server wired with `TokenVerifier`, `AuthSettings`, and scope checks before specifying auth for your Python flagship
+- 🎬 [MCP Gets OAuth: Understanding the New Authorization Specification](https://www.youtube.com/watch?v=EXxIeOfJsqA) (Microsoft Developer, 33 min, Jul 2025): watch `00:00–20:00` (20 min) — Aaron Parecki (OAuth 2.1 spec author) and Dan Delimarsky walking through the MCP authorization flow end to end
+- ⌨️ [MCP Python SDK `simple-auth` example](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers/simple-auth) (Model Context Protocol, 10 min code walkthrough): clone and run `mcp_simple_auth/` (`token_verifier.py` and `server.py`) to see a working Python MCP resource server wired with `TokenVerifier`, `AuthSettings`, and scope checks
+
+**Hands-on code check (30 min):** Adapt `TokenVerifier` and `require_scopes` into your Python flagship with Claude Code, review every line, and run `pytest` tests verifying both an authorized caller and a rejected/unscoped caller.
 
 ### Reference (look up while coding)
 
@@ -60,7 +63,7 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ### If you have extra time
 
-- 🎬 [MCP Gets OAuth: Understanding the New Authorization Specification](https://www.youtube.com/watch?v=EXxIeOfJsqA) (Microsoft Developer, 33 min, Jul 2025): Aaron Parecki (OAuth 2.1 spec author) and Dan Delimarsky walking through the MCP authorization flow end to end
+- 🎬 [MCP Gets OAuth: Understanding the New Authorization Specification](https://www.youtube.com/watch?v=EXxIeOfJsqA&t=1200s) (Microsoft Developer, 33 min, Jul 2025): finish `20:00–32:55` (13 min) on dynamic client registration and enterprise IdPs
 
 ## 5. 🔍 Trace — Authenticated & unauthorized MCP tool calls
 

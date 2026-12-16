@@ -4,15 +4,14 @@ Tasks are in this week's [issue](../../../issues). Every session fits inside one
 
 ## 1. 📖 Study — Embeddings, chunking, and pgvector indexing
 
-**Training budget:** 44 min (26 min live code-along + 18 min vector DB internals) + 16 min hands-on code check (`= 60 min`)
+**Training budget:** 26 min live code-along + 34 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [PGVector: Turn PostgreSQL into Vector Database (Python Tutorial)](https://www.youtube.com/watch?v=erNoI9COOn0&t=54s) (Sunny Solanki — CoderzColumn, 17 min, Nov 2025): code along `0:54–16:49` (16 min) — enabling `pgvector`, generating local embeddings from a CSV in Python, storing vectors in Postgres, cosine similarity queries, and creating IVFFlat / HNSW indexes ([companion code](https://github.com/sunny2309/postgresql_embeddings/tree/main/AI%20Embeddings%20in%20PostgreSQL%2BPGVector))
 - 🎬 [Advanced RAG Crash Course — Hybrid Search, Reranking, Chunking](https://www.youtube.com/watch?v=UrqpEhTr8Ow&t=253s) (NeuralNine, 41 min, Dec 2026): code along `4:13–14:13` (10 min) — fixed-size, recursive, and structure-aware chunking strategies in Python
-- 🎬 [Vector Databases Explained for System Design Interviews](https://www.youtube.com/watch?v=Fq73E8DQprc&t=153s) (Hello Interview, 25 min, Oct 2026): watch `2:33–20:19` (18 min) — exact vs. ANN search, HNSW, IVFFlat, filtered search, hybrid search, and when Postgres `pgvector` beats a dedicated vector DB
 
-**Hands-on code check (16 min):** Pull `embeddinggemma` in Ollama if not already local (`ollama pull embeddinggemma`), call `ollama.embed(model="embeddinggemma", ...)` from Python on 5 sample NHTSA complaint narratives, insert them into local Postgres using `psycopg3` and `pgvector`, and run one `<=>` cosine distance query.
+**Hands-on code check (34 min):** Pull `embeddinggemma` in Ollama if not already local (`ollama pull embeddinggemma`), code along in Python calling `ollama.embed(model="embeddinggemma", ...)` on 5 sample NHTSA complaint narratives, insert them into local Postgres using `psycopg3` + `pgvector`, and run one `<=>` cosine distance query.
 
 ### Reference (look up while coding)
 
@@ -44,6 +43,7 @@ Design the NHTSA complaint retrieval architecture on paper with no AI, then spen
 
 ### If you have extra time
 
+- 🎬 [Vector Databases Explained for System Design Interviews](https://www.youtube.com/watch?v=Fq73E8DQprc&t=153s) (Hello Interview, 25 min, Oct 2026): watch `2:33–20:19` (18 min) — exact vs. ANN search, HNSW, IVFFlat, filtered search, and when Postgres `pgvector` beats a dedicated vector DB
 - 🎬 [Are Vector Databases Still Needed? RAG, AI Agents & Search](https://www.youtube.com/watch?v=rXFV1ivDe6c) (IBM Technology, 10 min, Nov 2026): watch `0:00–9:50` (10 min) — the Retrieval Pyramid and when keyword search or Postgres `pgvector` beats a dedicated vector database
 
 ## 3. ✋ Hand — Chunk, embed, and query complaints in Python

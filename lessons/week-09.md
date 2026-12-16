@@ -4,16 +4,15 @@ Tasks are in this week's [issue](../../../issues). Every session fits inside one
 
 ## 1. 📖 Study — Hybrid search (RRF), reranking, and retrieval evals
 
-**Training budget:** 44 min (18 min live code-along & RRF SQL + 26 min retrieval evals & context engineering) + 16 min hands-on code check (`= 60 min`)
+**Training budget:** 34 min (18 min live code-along & RRF SQL + 16 min retrieval evals) + 26 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [Advanced RAG Crash Course — Hybrid Search, Reranking, Chunking](https://www.youtube.com/watch?v=UrqpEhTr8Ow&t=968s) (NeuralNine, 41 min, Dec 2026): code along `16:08–26:55` and `31:55–33:58` (13 min) — contextual chunk enrichment, cross-encoder reranking, and BM25 + vector hybrid search in Python
 - ⌨️ [pgvector-python: Hybrid search with RRF](https://github.com/pgvector/pgvector-python/blob/master/examples/hybrid_search/rrf.py) (pgvector-python, 5 min): read and prep the runnable 50-line `psycopg3` + Postgres `to_tsvector` + `pgvector` Reciprocal Rank Fusion CTE
 - 🎬 [How to Evaluate Agent Retrieval](https://www.youtube.com/watch?v=hzWv-apa4k4&t=185s) (Hamel Husain with Glean engineers, 50 min, Nov 2026): watch `3:05–15:53` and `22:22–25:14` (16 min) — building enterprise retrieval eval sets, context selection metrics, and Precision@K vs. Recall@K when an LLM is the reader
-- 🎬 [Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I) (IBM Technology, 10 min, Oct 2026): watch `0:00–10:15` (10 min) — context poisoning, distraction, confusion from tool bloat, and clash
 
-**Hands-on code check (16 min):** Adapt `rrf.py` to your local Postgres + `pgvector` complaints table (swapping `SentenceTransformer` for local Ollama `embeddinggemma`), run vector-only, keyword-only (`to_tsvector`), and RRF queries on three NHTSA complaint queries, and diff the top-5 returned complaint IDs.
+**Hands-on code check (26 min):** Adapt `rrf.py` to your local Postgres + `pgvector` complaints table (swapping `SentenceTransformer` for local Ollama `embeddinggemma`), run vector-only, keyword-only (`to_tsvector`), and RRF queries on three NHTSA complaint queries, and diff the top-5 returned complaint IDs.
 
 ### Reference (look up while coding)
 
@@ -23,6 +22,7 @@ Tasks are in this week's [issue](../../../issues). Every session fits inside one
 
 ### If you have extra time
 
+- 🎬 [Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I) (IBM Technology, 10 min, Oct 2026): watch `0:00–10:15` (10 min) — context poisoning, distraction, confusion from tool bloat, and clash
 - 📓 [Hybrid search and reranking](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/03-rag/02-hybrid-and-reranking.ipynb) (AI Engineer Notebooks): runnable notebook comparing BM25 + vector fusion and reranking
 - 📖 [Contextual retrieval](https://www.anthropic.com/engineering/contextual-retrieval) (Anthropic, 10 min): benchmark deep dive on contextual chunk prefixes, BM25 + embeddings, RRF, and reranking
 - 📖 [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (Anthropic, 14 min): curating the smallest high-signal token set, avoiding context rot, and keeping tool outputs tight
