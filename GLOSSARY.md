@@ -8,21 +8,29 @@ A personal 90-day learning roadmap and the work it produces.
 One planned hour of learning, with its task decided beforehand. There are five a week.
 _Avoid_: study time, block
 
-**Hand session**:
-A session where code is written with no agent, chat or AI autocomplete. Docs are allowed, and AI may review the result afterwards.
+**Study session** (📖):
+A dedicated 1-hour session for learning a brand-new domain: reading or watching curated material (≤ 45 minutes) and running or tweaking a guided example (15–20 minutes), with no pressure to build from scratch yet.
+_Avoid_: reading day, passive study
+
+**Hand session** (✋):
+A session where code is written from scratch with no agent, chat or AI autocomplete — after studying a new domain, or at crash-course pace for high-transfer skills. Docs are allowed, and AI may review the result afterwards.
 _Avoid_: manual coding, no-AI day
 
-**Design session**:
-A hand session spent designing a system on paper instead of writing code. It ends with one written page.
+**Design session** (✏️):
+A hand session spent designing an FDE or AI system on paper instead of writing code. It ends with one written page covering choices, trade-offs, and failure modes.
 _Avoid_: whiteboarding, architecture review
+
+**Agentic session** (🤖):
+A session where I write the spec, an agent builds the code, and I review every line.
+_Avoid_: vibe coding, autopilot
+
+**Trace** (🔍):
+Following one path through agent-written code, from input to result, slowly enough to explain every step.
+_Avoid_: review, skim
 
 **Lesson**:
 The study material for one week, split by session. It links to teaching; the tasks stay in the issue.
 _Avoid_: module, course
-
-**Trace**:
-Following one path through agent-written code, from input to result, slowly enough to explain every step.
-_Avoid_: review, skim
 
 **Module**:
 A self-contained piece of practice work that lives in this repo.
@@ -36,6 +44,6 @@ _Avoid_: capstone, main project
 Questions whose correct answers are already known, used to score a system the same way every time.
 _Avoid_: test data, benchmark
 
-**Customer**:
+**Customer** (💬):
 The person whose problem the flagship solves. Here it is a role played by Claude.
 _Avoid_: user, client
