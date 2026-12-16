@@ -4,15 +4,14 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ## 1. 📖 Study — Golden sets & deterministic evals
 
-**Training budget:** 40 min (14 min video + 11 min targeted reading + 15 min notebook code-along) + 20 min hands-on code check (`= 60 min`)
+**Training budget:** 29 min (14 min video + 15 min notebook code-along) + 31 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [AI Eval Concepts Explained in 15 Minutes](https://www.youtube.com/watch?v=3rlYBCDK0K4) (Hamel Husain, Nov 2026 — watch `0:00–14:24`, 14 min): product-specific evals vs. foundation benchmarks, trace annotation, code-based assertions, and binary pass/fail discipline
-- 📖 [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) (Hamel Husain, 11 min targeted skim): focus on Level 1 unit tests and domain-specific deterministic assertions before building features
 - 📓 [Golden sets](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/04-evals/01-golden-sets.ipynb) (AI Engineer Notebooks, 15 min code-along): walk through golden-set structure, schema, and exact-answer grading code
 
-**Hands-on code check (20 min):** Run `01-golden-sets.ipynb` locally against Ollama (`qwen3.5:4b`) and rewrite two test cases in Python so they grade strictly via exact-answer assertions under [ADR-0002](../docs/adr/0002-local-models-and-exact-answers.md) (no LLM-as-a-judge).
+**Hands-on code check (31 min):** Run `01-golden-sets.ipynb` locally against Ollama (`qwen3.5:4b`) and rewrite two test cases in Python so they grade strictly via exact-answer assertions under [ADR-0002](../docs/adr/0002-local-models-and-exact-answers.md) (no LLM-as-a-judge).
 
 ### Reference (look up while coding)
 
@@ -21,6 +20,7 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ### If you have extra time
 
+- 📖 [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) (Hamel Husain, 17 min): Level 1 unit tests and domain-specific deterministic assertions before building features
 - 📖 [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) (Anthropic, 26 min): deep dive into deterministic vs. model-based graders and agent eval suites
 
 ## 2. ✋ Hand — Problem brief & business scoping

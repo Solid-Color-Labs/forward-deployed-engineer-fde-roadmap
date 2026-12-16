@@ -4,15 +4,14 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ## 1. 📖 Study — Deterministic eval harnesses & Text-to-SQL
 
-**Training budget:** 40 min (23 min live code-along videos + 17 min notebook code-along) + 20 min hands-on code check (`= 60 min`)
+**Training budget:** 29 min (12 min live code-along video + 17 min notebook code-along) + 31 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [Build a Local Text-to-SQL Engine (Ollama, DuckDB, Streamlit)](https://www.youtube.com/watch?v=inlVFtbYKYg) (The Data and AI Guy, 12 min, May 2026 — full watch `0:00–12:18`, 12 min): live code walkthrough building a 100% local Text-to-SQL pipeline with Ollama, schema grounding, and read-only SQL safety validation
-- 🎬 [Structured Outputs with Ollama from Local AI Models - Hands-on Tutorial](https://www.youtube.com/watch?v=jklzyaN514w) (Fahd Mirza, 11 min, Dec 2024 — full watch `0:00–11:17`, 11 min): live Python code-along constraining local Ollama responses to strict Pydantic JSON schemas for deterministic parsing
 - 📓 [Measuring outputs](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/02-evals-basics/01-measuring-outputs.ipynb) (AI Engineer Notebooks, 17 min code-along): exact-match, numeric-tolerance, and execution-based scoring code
 
-**Hands-on code check (20 min):** Run `01-measuring-outputs.ipynb` locally against Ollama (`qwen3.5:4b`), add a Pydantic structured-output schema for a generated SQL response, and tweak one grader to compare a parsed query result against a known numeric answer under [ADR-0002](../docs/adr/0002-local-models-and-exact-answers.md).
+**Hands-on code check (31 min):** Run `01-measuring-outputs.ipynb` locally against Ollama (`qwen3.5:4b`), add a Pydantic structured-output schema for a generated SQL response, and tweak one grader to compare a parsed query result against a known numeric answer under [ADR-0002](../docs/adr/0002-local-models-and-exact-answers.md).
 
 ### Reference (look up while coding)
 
@@ -21,6 +20,7 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ### If you have extra time
 
+- 🎬 [Structured Outputs with Ollama from Local AI Models - Hands-on Tutorial](https://www.youtube.com/watch?v=jklzyaN514w) (Fahd Mirza, 11 min, Dec 2024 — full watch `0:00–11:17`, 11 min): live Python code-along constraining local Ollama responses to strict Pydantic JSON schemas
 - 🎬 [Chat with MySQL Database with Python | LangChain Tutorial](https://www.youtube.com/watch?v=9ccl1_Wu24Q&t=563s) (Alejandro AO, 37 min, Feb 2024 — watch `9:23–29:45`, 20 min): schema prompt construction and query execution walkthrough
 
 ## 2. ✏️ Design — Text-to-SQL & deterministic eval architecture

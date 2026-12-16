@@ -15,7 +15,11 @@ Write the NHTSA fetch client from scratch with no AI generation or autocomplete:
 
 ## 2. ✋ Hand — Postgres schema & `psycopg3 COPY` bulk loader
 
-**Prep:** `0 min` (look up `psycopg3 COPY` syntax while coding) · **Build:** `60 min`
+**Prep:** `8 min` (walk through the `psycopg3` streaming `COPY` pattern before coding) · **Build:** `52 min`
+
+### Training (code-along)
+
+- 📖 [Building Python Apps With PostgreSQL and Psycopg3](https://www.tigerdata.com/learn/building-python-apps-with-postgresql-and-psycopg3) (TigerData, 8 min code walkthrough): review the `with cur.copy(...)` batch ingestion section before coding your NHTSA loader
 
 Write the NHTSA Postgres schema (`complaints`, `recalls`, indexes on `make`, `model`, `model_year`, `component`) and the `psycopg3 COPY` bulk loader from scratch with no AI generation or autocomplete.
 

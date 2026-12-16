@@ -41,16 +41,15 @@ Wire the local Ollama (`qwen3.5:4b`) eval runner against the FastMCP tools, vers
 
 ## 3. 📖 Study — LLM/RAG/MCP observability with Arize Phoenix
 
-**Training budget:** 36 min (26 min live video walkthroughs + 10 min runnable Python code) + 24 min hands-on code check (`= 60 min`)
+**Training budget:** 26 min live video walkthroughs + 34 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [OpenTelemetry Concepts for AI: Span, Trace, Session](https://www.youtube.com/watch?v=7XgNHzHXeaM) (Mikyo King, Arize AI, 9 min, Jun 2025): full watch (9 min) — spans, parent-child trace trees, `trace_id`, and sessions in Arize Phoenix
 - 🎬 [How to See Inside Your AI Agent: Tracing, Latency & Cost with Arize Phoenix](https://www.youtube.com/watch?v=Z6c2Xtruywc&t=374s) (TechyTacos, 13 min, Oct 2026): watch `6:14–12:58` (7 min) — live setup of `phoenix.otel.register`, local Phoenix UI, and reading latency, token counts, and `LLM`/`TOOL`/`AGENT` spans
 - 🎬 [Tracing MCP Clients & Servers: How-To](https://www.youtube.com/watch?v=dhK2pWQdGjk) (John, Arize AI, 10 min, Apr 2025): full watch (10 min) — live Python walkthrough propagating OpenInference trace context across an MCP client and server into one unified trace
-- ⌨️ [OpenInference MCP Tracing Examples](https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-mcp/examples) (Arize OpenInference GitHub, 10 min code walkthrough): inspect the runnable Python client/server instrumentation code (`phoenix.otel.register` + `MCPInstrumentor`)
 
-**Hands-on code check (24 min):** Start local Phoenix (`uvx --from arize-phoenix phoenix serve`), run a minimal `OllamaInstrumentor` script against local `qwen3.5:4b` (using the Reference Ollama tracing snippet below), and inspect the captured `LLM` span, token counts, and latency at `http://localhost:6006`.
+**Hands-on code check (34 min):** Start local Phoenix (`uvx --from arize-phoenix phoenix serve`), inspect [`openinference-instrumentation-mcp/examples`](https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-mcp/examples), run a minimal `OllamaInstrumentor` script against local `qwen3.5:4b`, and inspect the captured `LLM` span, token counts, and latency at `http://localhost:6006`.
 
 ### Reference (look up while coding)
 

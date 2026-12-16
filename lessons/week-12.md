@@ -4,18 +4,18 @@ Tasks are in this week's [issue](../../../issues). Session 1 is a dedicated gove
 
 ## 1. 📖 Study — AI governance & NIST AI RMF
 
-**Training budget:** 38 min (23 min videos + 15 min Playbook mapping) + 22 min flagship risk outline (`= 60 min`)
+**Training budget:** 23 min governance videos + 37 min hands-on flagship risk outline (`= 60 min`)
 
 ### Training
 
 - 🎬 [Mastering AI Risk: NIST's Risk Management Framework Explained](https://www.youtube.com/watch?v=0oeD2Wf25wY) (IBM Technology, 9 min, Aug 2025): watch `00:00–08:49` (9 min; the four core functions start at `03:00`) — `Govern`, `Map`, `Measure`, and `Manage` in 9 minutes
 - 🎬 [NIST AI RMF 2.0 Draft: What Changed and What It Means for You](https://www.youtube.com/watch?v=ZARCr7bjRXA) (Obi Ogbanufe, PhD, 14 min, Dec 2026): watch `00:00–13:35` (14 min; operational evidence and authorization changes start at `10:30`) — the December 2026 draft (SI RMF 2.0) and why logs, permissions, and kill-switch thresholds now count as governance evidence
-- 📖 [AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/) (NIST, 15 min): browse one subcategory per function (`Govern`, `Map`, `Measure`, `Manage`) to map your flagship's risks and controls
 
-**Hands-on governance check (22 min):** Draft a four-function (`Govern`, `Map`, `Measure`, `Manage`) risk outline for your Python NHTSA flagship, tying each control to concrete artifacts you built (bearer-token scopes, red-team `pytest` suite, PII-redacted `.jsonl` audit log).
+**Hands-on governance check (37 min):** Using the NIST AI RMF Playbook below as lookup, draft a four-function (`Govern`, `Map`, `Measure`, `Manage`) risk outline for your Python NHTSA flagship, tying each control to concrete artifacts you built (bearer-token scopes, red-team `pytest` suite, PII-redacted `.jsonl` audit log).
 
 ### Reference (look up while drafting)
 
+- 📖 [AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/) (NIST): lookup one subcategory per function (`Govern`, `Map`, `Measure`, `Manage`) while mapping your flagship's risks and controls
 - 📖 [Generative AI Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) (NIST)
 
 ### If you have extra time

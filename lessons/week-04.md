@@ -4,14 +4,13 @@ Tasks are in this week's [issue](../../../issues). Every session fits strictly i
 
 ## 1. 📖 Study — Agent loop from scratch & tool calling
 
-**Training budget:** 40 min (25 min live code-along video + 15 min notebook code-along) + 20 min hands-on code check (`= 60 min`)
+**Training budget:** 25 min live code-along video + 35 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [How AI Agents Actually Work (Explained in One Python File)](https://www.youtube.com/watch?v=Q3Gb7Rjre3U) (Dave Ebbelaar, 32 min, Sep 2025 — code along `0:00–24:56`, 25 min): building a tool-calling agent class, tool schemas, execution loop, and conversation state from scratch in pure Python with no framework
-- 📓 [Agent loop from scratch](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/05-agents/01-agent-loop-from-scratch.ipynb) (AI Engineer Notebooks, 15 min code-along): walk through the tool-dispatch loop and stopping conditions in runnable cells
 
-**Hands-on code check (20 min):** Run `01-agent-loop-from-scratch.ipynb` locally against Ollama (`qwen3.5:4b`), add a `max_steps` guard and structured tool-error return so a looping or failing model terminates cleanly.
+**Hands-on code check (35 min):** Open and run [`01-agent-loop-from-scratch.ipynb`](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/05-agents/01-agent-loop-from-scratch.ipynb) locally against Ollama (`qwen3.5:4b`), add a `max_steps` guard and structured tool-error return so a looping or failing model terminates cleanly.
 
 ### Reference (look up while coding)
 
@@ -38,16 +37,15 @@ Build a minimal Python tool-calling agent loop from scratch (no framework — `h
 
 ## 3. 📖 Study — Local inference, quantization & KV cache
 
-**Training budget:** 40 min (26 min engineering videos + 14 min notebook code-along) + 20 min hands-on code check (`= 60 min`)
+**Training budget:** 26 min (18 min engineering videos + 8 min notebook walkthrough) + 34 min hands-on local benchmarking (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [What Is LLM Inference?](https://www.youtube.com/watch?v=615-yWyS1n0) (IBM Technology, Oct 2026 — watch `0:00–7:46`, 8 min): compute-bound prefill vs. memory-bandwidth-bound decode, KV cache, TTFT, and inter-token latency
-- 🎬 [Inference Engines explained in 10min..](https://www.youtube.com/watch?v=_xM8scs4_x4) (Caleb Writes Code, Sep 2026 — watch `0:00–4:12` and `5:05–9:09`, 8 min; skips sponsor): how `llama.cpp` (Ollama's engine), vLLM, and SGLang manage memory mapping, KV cache, and batching
 - 🎬 [Optimize Your AI: Quantization Explained](https://www.youtube.com/watch?v=K75j8MkwgJ0&t=64s) (Matt Williams, Dec 2024 — watch `1:04–10:30`, 10 min; skips blooper reel): Q2/Q4/Q8/K-quants and Ollama KV cache quantization (`OLLAMA_FLASH_ATTENTION`, `OLLAMA_KV_CACHE_TYPE`)
-- 📓 [Inference performance](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/09-serving-inference/02-inference-performance.ipynb) (AI Engineer Notebooks, 14 min code-along): batching, KV cache, and quantization trade-offs in runnable Python
+- 📓 [Inference performance](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/09-serving-inference/02-inference-performance.ipynb) (AI Engineer Notebooks, 8 min code walkthrough): batching, KV cache, and quantization trade-offs in runnable Python
 
-**Hands-on code check (20 min):** Run `02-inference-performance.ipynb` and `ollama ps` locally to compare `qwen3.5:4b` RAM usage, TTFT, and tokens/sec at default context vs. `OLLAMA_KV_CACHE_TYPE=q8_0` on your 16 GB laptop.
+**Hands-on code check (34 min):** Run `02-inference-performance.ipynb` and `ollama ps` locally to benchmark `qwen3.5:4b` RAM usage, TTFT, and tokens/sec at default context vs. `OLLAMA_KV_CACHE_TYPE=q8_0` on your 16 GB laptop.
 
 ### Reference (look up while coding)
 
@@ -56,6 +54,7 @@ Build a minimal Python tool-calling agent loop from scratch (no framework — `h
 
 ### If you have extra time
 
+- 🎬 [Inference Engines explained in 10min..](https://www.youtube.com/watch?v=_xM8scs4_x4) (Caleb Writes Code, Sep 2026 — watch `0:00–4:12` and `5:05–9:09`, 8 min; skips sponsor): how `llama.cpp`, vLLM, and SGLang manage memory mapping, KV cache, and batching
 - 📖 [Mastering LLM techniques: inference optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/) (NVIDIA, 23 min): hardware-level deep dive on KV cache management and quantization
 
 ## 4. 🤖 Agentic — Local model benchmark & quantization trade-offs

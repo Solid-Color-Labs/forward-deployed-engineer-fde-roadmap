@@ -4,20 +4,23 @@ Tasks are in this week's [issue](../../../issues). Session 1 is a dedicated code
 
 ## 1. 📖 Study — Prompt injection, trust boundaries & agent attack surfaces
 
-**Training budget:** 43 min (16 min talk + 7 min threat model + 20 min local Ollama notebook) + 17 min hands-on code check (`= 60 min`)
+**Training budget:** 31 min (16 min talk + 15 min local Ollama notebook code-along) + 29 min hands-on IDE coding (`= 60 min`)
 
 ### Training (code-along)
 
 - 🎬 [Real AI Agent Attacks and What Would Have Stopped Them](https://www.youtube.com/watch?v=5O6jLtoeKrg) (Andrey Rybka, Bloomberg / AI Engineer, 16 min, Oct 2026): watch `00:00–15:44` (16 min; layered defense at `03:04`, Rule of Two at `06:09`) — real sandbox escapes, poisoned MCP packages, and deterministic tool brokers
-- 📖 [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (Simon Willison, 7 min): why private data + untrusted input + external actions breaks agent security
-- 📓 [Prompt injection and the trust boundary](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/07-security/01-prompt-injection-and-trust.ipynb) (AI Engineer Notebooks, 20 min code-along): clone and run locally against Ollama (`qwen3.5:4b`, see [README](README.md#running-the-notebooks-locally))
+- 📓 [Prompt injection and the trust boundary](https://github.com/calmrocks/ai-engineer-notebooks/blob/main/07-security/01-prompt-injection-and-trust.ipynb) (AI Engineer Notebooks, 15 min code-along): clone and run locally against Ollama (`qwen3.5:4b`, see [README](README.md#running-the-notebooks-locally))
 
-**Hands-on code check (17 min):** Modify two injection payloads in `01-prompt-injection-and-trust.ipynb` (one direct instruction override, one indirect tool-output injection), observe where the trust boundary fails on `qwen3.5:4b`, and add one programmatic Python guard that blocks the unauthorized action.
+**Hands-on code check (29 min):** Modify two injection payloads in `01-prompt-injection-and-trust.ipynb` (one direct instruction override, one indirect tool-output injection), observe where the trust boundary fails on `qwen3.5:4b`, and write a programmatic Python guard that blocks the unauthorized action.
 
 ### Reference (look up while coding)
 
 - 📖 [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (OWASP): ASI01–ASI06 lookup (goal hijack, tool misuse, privilege abuse, MCP supply chain, context poisoning)
 - 📖 [LLM01: Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) (OWASP): attack taxonomy reference
+
+### If you have extra time
+
+- 📖 [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (Simon Willison, 7 min): why private data + untrusted input + external actions breaks agent security
 
 ## 2. ✋ Hand — PII-safe structured audit logging in Python
 
