@@ -1,41 +1,60 @@
 # Week 5: Start the flagship
 
-Tasks are in this week's [issue](../../../issues). Every session fits inside one hour — start with the required prep (≤ 10 minutes) and leave deep dives for extra time.
+Tasks are in this week's [issue](../../../issues). Every session fits inside one hour — rely on your Week 0–4 Python/Postgres skills and use the **Reference** links only for lookup while coding (`0 min` required prep, leaving the full hour to build or trace). Everything runs locally in Python (`uv`, `httpx`, `psycopg3`, Postgres/`pgvector` per [ADR-0004](../docs/adr/0004-all-python-flagship.md)).
 
-## 1. ✋ Hand: NHTSA API client (`httpx`)
+## 1. ✋ Hand — NHTSA API client (`httpx`)
 
-_Prep: 8 min (≤ 10 min). Write the fetch client from scratch with no AI generation or autocomplete._
+**Prep:** `0 min` (rely on Week 0 `httpx` + `pydantic` v2 skills; look up the Reference docs below while coding) · **Build:** `60 min`
 
-- 📖 [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs, 8 min): read "Timeouts" and "Exceptions" — like Spring's `RestClient`
+Write the NHTSA fetch client from scratch with no AI generation or autocomplete: explicit timeouts, status checks (`raise_for_status()`), typed exception handling, and `pydantic` v2 validation for fetched complaint/recall records.
 
-## 2. ✋ Hand: Postgres schema & `psycopg3 COPY` bulk loader
+### Reference (look up while coding)
 
-_Prep: 8 min (≤ 10 min). Write the schema and `COPY` loader from scratch._
+- 📖 [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs): `httpx.Client`, "Timeouts", and "Exceptions" — like Spring's `RestClient`
+- 📖 [Pydantic v2 Models](https://docs.pydantic.dev/latest/concepts/models/) (Pydantic docs): `model_validate` for external API payloads
 
-- 📖 [COPY](https://www.psycopg.org/psycopg3/docs/basic/copy.html) (psycopg3 docs, 8 min): fast bulk loading into Postgres with `copy()`
+## 2. ✋ Hand — Postgres schema & `psycopg3 COPY` bulk loader
 
-## 3. 🤖 Agentic: flagship repo scaffold & local Postgres
+**Prep:** `0 min` (look up `psycopg3 COPY` syntax while coding) · **Build:** `60 min`
 
-_Prep: 6 min (≤ 10 min). Write the spec for the standalone Python flagship repo (`uv` + Postgres/`pgvector` Compose), let the agent build, and review every line._
+Write the NHTSA Postgres schema (`complaints`, `recalls`, indexes on `make`, `model`, `model_year`, `component`) and the `psycopg3 COPY` bulk loader from scratch with no AI generation or autocomplete.
 
-- 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs, 6 min): `pyproject.toml`, `uv.lock`, and package layout
+### Reference (look up while coding)
 
-If you have extra time:
+- 📖 [COPY](https://www.psycopg.org/psycopg3/docs/basic/copy.html) (psycopg3 docs): fast bulk loading into Postgres with `copy()`
+- 📖 [Passing parameters to SQL queries](https://www.psycopg.org/psycopg3/docs/basic/params.html) (psycopg3 docs): server-side binding and safe SQL composition
 
-- 📖 [Official Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) (MCP GitHub): skim repo layout and `uv add "mcp[cli]"`
+## 3. 🤖 Agentic — Flagship repo scaffold & local Postgres
 
-## 4. 🤖 Agentic: full NHTSA complaints & recalls pipeline
+**Prep:** `0 min` (rely on Week 0 `uv` project layout; look up Reference links while reviewing) · **Build:** `60 min`
 
-_Prep: 8 min (≤ 10 min). Load NHTSA complaints and recalls via `psycopg3 COPY` and check key query plans._
+Write the spec for the standalone Python flagship repo (`uv` + Postgres/`pgvector` Docker Compose), let the agent build the scaffold, and review every line.
 
-- 📖 [Using `EXPLAIN`](https://www.postgresql.org/docs/current/using-explain.html) (PostgreSQL docs, 8 min): read "EXPLAIN Basics" to verify indexes on make, model, year, and component
+### Reference (look up while coding)
 
-If you have extra time:
+- 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs): `pyproject.toml`, `uv.lock`, and package layout
 
-- 📖 [Passing parameters to SQL queries](https://www.psycopg.org/psycopg3/docs/basic/params.html) (psycopg3 docs, 6 min): server-side binding and safe SQL composition
+### If you have extra time
 
-## 5. 🔍 Trace: end-to-end NHTSA ingestion
+- ⌨️ [Official Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) (MCP GitHub): skim repo layout and `uv add "mcp[cli]"` ahead of Week 6
 
-_Prep: 0 min. Use the full hour._
+## 4. 🤖 Agentic — Full NHTSA complaints & recalls pipeline
 
-Nothing new to study. Trace one NHTSA vehicle fetch → normalization → `psycopg3 COPY` load → `EXPLAIN` query plan end to end, then write up the week.
+**Prep:** `0 min` (look up `EXPLAIN` syntax while verifying query plans) · **Build:** `60 min`
+
+Spec and run the full NHTSA complaints and recalls ingestion pipeline via `psycopg3 COPY`, then run `EXPLAIN` on your core lookup queries to verify indexes on `make`, `model`, `model_year`, and `component`.
+
+### Reference (look up while coding)
+
+- 📖 [Using `EXPLAIN`](https://www.postgresql.org/docs/current/using-explain.html) (PostgreSQL docs): "EXPLAIN Basics" to verify index scans vs. sequential scans
+- 📖 [Passing parameters to SQL queries](https://www.psycopg.org/psycopg3/docs/basic/params.html) (psycopg3 docs): safe parameterized queries
+
+## 5. 🔍 Trace — End-to-end NHTSA ingestion
+
+**Prep:** `0 min` · **Trace:** `60 min`
+
+Nothing new to study. Trace one NHTSA vehicle fetch → `pydantic` normalization → `psycopg3 COPY` load → `EXPLAIN` query plan end to end, slowly enough to explain every step, then write up the week.
+
+### Reference (look up while coding)
+
+- 📖 [Using `EXPLAIN`](https://www.postgresql.org/docs/current/using-explain.html) (PostgreSQL docs) · [COPY](https://www.psycopg.org/psycopg3/docs/basic/copy.html) (psycopg3 docs)
