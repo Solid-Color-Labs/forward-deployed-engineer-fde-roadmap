@@ -1,58 +1,86 @@
-# Week 0: Python crash course for a Java/Scala developer
+# Week 0: Python application structure & modern workflow (for a Java/Scala developer)
 
-Tasks are in this week's [issue](../../../issues). This is a 4-hour Java/Scala → Python delta — not an intro to programming. Skip any syntax you already recognize, keep Imperial College's chapters as a fast skim (ignore its undergrad 30–45 minute chapter estimates), and spend the remaining minutes running code in `uv`.
+Tasks are in this week's [issue](../../../issues). Four 1-hour sessions pitched at a 10-YOE Java/Scala engineer with 0 YOE in Python.
 
-Every session obeys its 1-hour budget (`📖 Study`: ≤ 45 min reading/video + 15–20 min guided run; `✋ Hand`: ≤ 10 min prep + 50+ min building from scratch).
+You already know variables, loops, OOP, and packages — you don't need intro programming exercises. What you need before Week 1 is **how a real Python application is structured, validated, and tested end to end** (`pyproject.toml`, `src/` layout, `uv`, `pydantic` v2, `httpx`, `pytest`). Every `📖 Study` session below is a **code-along**; official library docs and syntax cheat sheets are separated under **Reference** for lookup while coding.
 
-## 1. 📖 Study — `uv` workflow & Java/Scala → Python syntax delta
+## 1. 📖 Study — Python project structure, packages & `uv` workflow
 
-**Study budget: 40 min** (plus 20 min guided run: `uv init`, add a script, and transform a list of dicts using list/dict comprehensions).
+**Training budget:** 42 min code-along + 18 min IDE setup (`= 60 min`)
 
-- 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs, 10 min): `uv init`, `pyproject.toml`, `uv add`, `uv.lock`, and `uv run`
-- 📖 [Python tooling for Java developers](https://pydevtools.com/handbook/explanation/python-tooling-for-java-developers/) (pydevtools, 8 min): Maven/Gradle → `uv`, JUnit → `pytest`, Checkstyle → `ruff`
-- 📖 [Python for Java Programmers — Chapters 4–7](https://python.pages.doc.ic.ac.uk/java/lessons/java/04-seq/index.html) (Imperial College, 15 min fast delta skim): skim [sequence types](https://python.pages.doc.ic.ac.uk/java/lessons/java/04-seq/index.html), [sets & dicts](https://python.pages.doc.ic.ac.uk/java/lessons/java/05-dict/index.html), [control flow](https://python.pages.doc.ic.ac.uk/java/lessons/java/06-control/index.html), and [functions](https://python.pages.doc.ic.ac.uk/java/lessons/java/07-function/index.html) for syntax deltas only — ignore the undergrad 30–45 min per-chapter estimates
-- 📖 [Data structures — comprehensions](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions) (Python docs, 7 min): sections 5.1.3–5.6 (list/dict/set comprehensions and unpacking replace Java Streams and Scala `map`/`filter`)
+### Training (code-along)
 
-If you have extra time:
+- 🎬 [Python Project Structure: UV & Pytest | avoid module not found!](https://www.youtube.com/watch?v=gtdgkeekVzQ) (Dr Pi, 11 min, Jun 2026): full watch — flat vs. `src/` package layout, `__init__.py`, importing your own modules, and running `uv run pytest` cleanly
+- 🎬 [Anatomy of a Scalable Python Project (FastAPI)](https://www.youtube.com/watch?v=Af6Zr0tNNdE&t=38s) (ArjanCodes, 21 min, Oct 2025): watch `0:38–20:42` (20 min) — real production Python app anatomy (`api/`, `services/`, `models/`, `core/config`), dependency injection, logging, hermetic tests, and `uv` tooling (maps directly to Spring Boot layers)
+- 🎬 [Python Tutorial: UV — A Faster, All-in-One Package Manager](https://www.youtube.com/watch?v=AMdG7IjgSPM&t=343s) (Corey Schafer, 27 min, Apr 2025): watch `5:43–16:30` (11 min) — live `uv init`, `uv add`, `pyproject.toml`, lockfiles, and `uv run`
 
-- 🎬 [UV: A Faster, All-in-One Package Manager](https://www.youtube.com/watch?v=AMdG7IjgSPM&t=343s) (Corey Schafer, 27 min; watch 05:43–15:30, 10 min): live walkthrough of `uv init`, `pyproject.toml`, `uv.lock`, and `uv run`
-- 📖 [Chapters 1–3: intro, data types, variables](https://python.pages.doc.ic.ac.uk/java/lessons/java/01-intro/index.html) (Imperial College, 5 min skim): quick check on mutability and truthiness
+**Hands-on code check (18 min):** Run `uv init --package` in `modules/python-basics/` (`src/` layout), create one helper module under `src/` and one test under `tests/`, and verify `uv run pytest` imports your package cleanly.
 
-## 2. 📖 Study — Type hints, `dataclasses`, and `pydantic` v2
+### Reference (look up while coding)
 
-**Study budget: 37 min** (plus 23 min guided run: `uv add pydantic`, model a messy JSON record with `BaseModel`, and trigger a `ValidationError`).
+- 📖 [Chapters 4–7: sequences, dicts, control flow, functions](https://python.pages.doc.ic.ac.uk/java/lessons/java/04-seq/index.html) (Imperial College, *Python for Java Programmers*): Java→Python syntax lookup only (ignore its undergrad 30–40 min chapter estimates)
+- 📖 [Python tooling for Java developers](https://pydevtools.com/handbook/explanation/python-tooling-for-java-developers/) (pydevtools): Maven → `uv`, JUnit → `pytest`, Checkstyle → `ruff`
+- 📖 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (uv docs): `pyproject.toml` and dependency groups
 
-- 🎬 [Type Hinting vs Type Checking vs Data Validation](https://www.youtube.com/watch?v=fM4O9bModsE&t=240s) (Corey Schafer, 18 min; watch 04:00–16:30, 13 min): why Python ignores type hints at runtime, what `mypy` catches statically, and why Pydantic validates external boundaries
-- 🎬 [Better Python Code: Ditch the Dictionaries](https://www.youtube.com/watch?v=lM7zWJRrRtg) (ArjanCodes, 21 min; watch 00:00–17:52, 18 min): refactoring loose dicts into `dataclasses`, enums, value objects, and boundary validation
-- 📖 [Pydantic v2 — Models](https://docs.pydantic.dev/latest/concepts/models/) (Pydantic docs, 6 min): `BaseModel`, `model_validate`, `model_validate_json`, `model_dump`, and `ValidationError`
+## 2. 📖 Study — Data modeling & validation with `pydantic` v2
 
-If you have extra time:
+**Training budget:** 35 min code-along + 25 min IDE practice (`= 60 min`)
 
-- 📖 [Chapter 8: object-oriented programming](https://python.pages.doc.ic.ac.uk/java/lessons/java/08-oop/index.html) (Imperial College, 5 min skim): `self`, `__init__`, and dunder methods compared to Java classes
-- 📖 [Type hints cheat sheet](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html) (mypy docs): reference for `|` unions, `Protocol`, and generics
+### Training (code-along)
 
-## 3. 📖 Study — Files, CSV/JSON, errors, `httpx`, and `pytest`
+- 🎬 [Python Pydantic Tutorial: Complete Data Validation Course](https://www.youtube.com/watch?v=M81pfi64eeM) (Corey Schafer, 89 min, Oct 2025): code along `00:00–35:00` (35 min) — `BaseModel`, `Field` constraints, nested models, validation errors, `model_dump()`, and JSON serialization (replaces Java records + Bean Validation + Jackson)
 
-**Study budget: 34 min** (plus 26 min guided run: `uv add httpx && uv add --dev pytest`, fetch a public JSON endpoint or parse a CSV with `csv.DictReader`, and run `uv run pytest`).
+**Hands-on code check (25 min):** Inside `modules/python-basics/src/`, rewrite one Java domain DTO you know well as a nested `pydantic` v2 `BaseModel`, load a sample JSON payload, and trigger a `ValidationError` on a malformed field.
 
-- 📖 [Chapters 9–10: modules & files](https://python.pages.doc.ic.ac.uk/java/lessons/java/10-files/index.html) (Imperial College, 6 min fast delta skim): skim [modules](https://python.pages.doc.ic.ac.uk/java/lessons/java/09-modules/index.html) and [files/context managers](https://python.pages.doc.ic.ac.uk/java/lessons/java/10-files/index.html) (`with open(...)` ≈ Java try-with-resources)
-- 📖 [Errors and exceptions](https://docs.python.org/3/tutorial/errors.html#handling-exceptions) (Python docs, 6 min): sections 8.2–8.4 (`try`/`except`/`else`/`finally` and raising exceptions)
-- 📖 [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs, 8 min): `httpx.get`, `params`, `response.raise_for_status()`, `response.json()`, and `httpx.Client`
-- 📖 [Get started with pytest](https://docs.pytest.org/en/stable/getting-started.html) (pytest docs, 5 min): test discovery and plain `assert`
-- 🎬 [Learn Python Testing in 15 minutes (Unittest vs Pytest)](https://www.youtube.com/watch?v=69ZNyVeJ6ik&t=402s) (Indently, 16 min; watch 06:42–15:20, 9 min): skip `unittest`; covers `@pytest.fixture`, `pytest.raises`, and `@pytest.mark.parametrize`
+### Reference (look up while coding)
 
-If you have extra time:
+- 📖 [Pydantic v2 Models](https://docs.pydantic.dev/latest/concepts/models/) (Pydantic docs): `BaseModel`, `model_validate`, `model_dump`
+- 📖 [Type hints cheat sheet](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html) (mypy docs)
 
-- 📖 [csv — DictReader and DictWriter](https://docs.python.org/3/library/csv.html#csv.DictReader) (Python docs)
-- 📖 [json — JSON encoder and decoder](https://docs.python.org/3/library/json.html) (Python docs)
-- 📖 [pathlib — Object-oriented filesystem paths](https://docs.python.org/3/library/pathlib.html) (Python docs): prefer `Path` over string concatenation
+### If you have extra time
 
-## 4. ✋ Hand — Build one real tested data-cleaning script
+- 🎬 [Python Pydantic Tutorial: Complete Data Validation Course](https://www.youtube.com/watch?v=M81pfi64eeM&t=2100s) (Corey Schafer, 89 min): continue `35:00–89:25` for custom `@field_validator`, `@model_validator`, and computed fields
+- 🎬 [Better Python Code: Ditch the Dictionaries](https://www.youtube.com/watch?v=lM7zWJRrRtg) (ArjanCodes, 21 min, Jul 2026): watch `0:00–17:52` (18 min) — refactoring untyped dicts into `dataclasses` and typed structures
 
-**Prep budget: 0 min** (use Sessions 1–3; keep the [Pydantic Models](https://docs.pydantic.dev/latest/concepts/models/) and [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) docs open as reference while coding from scratch with no AI).
+## 3. 📖 Study — Building & testing a real Python HTTP/API app (`FastAPI` + `httpx` + `pytest`)
 
-Build one small, real Python script inside a `uv` project: fetch or load a messy CSV/JSON dataset with `httpx` or `csv.DictReader`, validate and normalize rows with `pydantic` (quarantining invalid records instead of crashing), write clean JSON output with `pathlib`/`json`, and test happy paths, malformed rows, and error handling with `pytest` (`@pytest.mark.parametrize` and `pytest.raises`).
+**Training budget:** 38 min code-along + 22 min IDE practice (`= 60 min`)
 
-If you have extra time:
+### Training (code-along)
 
-- 📖 [HTTPX Advanced Usage — Clients](https://www.python-httpx.org/advanced/clients/) (HTTPX docs): connection pooling and explicit timeouts (revisited in Week 5)
+- 🎬 [FastAPI Deep Dive: Build a REST API from Zero to Docker (Full Tutorial 2026)](https://www.youtube.com/watch?v=tAfOKD3yqzA) (Tech On Cue, 13 min, Dec 2026): full watch — end-to-end Python app from `uv init` → routes → Pydantic validation → storage → tests → Docker
+- 🎬 [Python FastAPI Tutorial (Part 17): Testing the API — Pytest, Fixtures & Mocking](https://www.youtube.com/watch?v=SO7m7nod0ts) (Corey Schafer, 82 min, Apr 2026): code along `00:00–25:00` (25 min) — `uv` dev dependencies, `pytest`, `conftest.py` shared fixtures, `httpx` / `TestClient`, and testing endpoints cleanly
+
+**Hands-on code check (22 min):** Inside `modules/python-basics/`, add a small `httpx` client (or one FastAPI route), create `tests/conftest.py` with a shared fixture, and write 2 passing `pytest` tests (`@pytest.mark.parametrize` and `pytest.raises`).
+
+### Reference (look up while coding)
+
+- 📖 [HTTPX QuickStart](https://www.python-httpx.org/quickstart/) (HTTPX docs): `httpx.get`, `httpx.Client`, timeouts, `raise_for_status()`
+- 📖 [Get started with pytest](https://docs.pytest.org/en/stable/getting-started.html) (pytest docs)
+- 📖 [Chapters 9–10: modules and files](https://python.pages.doc.ic.ac.uk/java/lessons/java/09-modules/index.html) (Imperial College): `with open(...)` and module imports lookup
+- 📖 [Errors and exceptions](https://docs.python.org/3/tutorial/errors.html) (Python docs): `try` / `except` / `raise`
+- 📖 [csv](https://docs.python.org/3/library/csv.html) (Python docs): `csv.DictReader`
+
+### If you have extra time
+
+- 🎬 [Python FastAPI Tutorial (Part 17): Testing the API](https://www.youtube.com/watch?v=SO7m7nod0ts&t=1500s) (Corey Schafer, 82 min): continue `25:00–82:25` for mocking external services and database test isolation
+- 🎬 [Learn Python Testing in 15 Minutes](https://www.youtube.com/watch?v=69ZNyVeJ6ik&t=402s) (Indently, 16 min, Jul 2026): watch `6:42–15:20` (9 min) — quick standalone `pytest` parametrization & fixtures refresher
+
+## 4. ✋ Hand — Build one real tested Python application
+
+**Prep:** `0 min` (rely on Sessions 1–3; use the Reference links below only while coding) · **Build:** `60 min`
+
+In `modules/python-basics/` using the `src/` package layout from Session 1, build a small, cohesive, tested Python application (CLI or mini FastAPI service) with no AI generation:
+
+1. Ingest a 10-row messy CSV (`csv.DictReader`) or JSON endpoint (`httpx`) containing at least one bad row.
+2. Validate every record with a `pydantic` v2 `BaseModel`, quarantining invalid rows with structured error reasons instead of crashing.
+3. Aggregate totals per category and write clean JSON output via `pathlib` / `json` (or return it from an endpoint).
+4. Write a `pytest` suite (`tests/conftest.py` + `@pytest.mark.parametrize` + `pytest.raises`) covering normal input, the quarantined bad row, and an empty input.
+
+### Reference (look up while coding)
+
+- 📖 [pathlib](https://docs.python.org/3/library/pathlib.html) (Python docs) · [json](https://docs.python.org/3/library/json.html) (Python docs) · [Pydantic ValidationError](https://docs.pydantic.dev/latest/errors/errors/) (Pydantic docs)
+
+### If you have extra time
+
+- ⌨️ [Optional Track: Weekly 30-min Python LeetCode drills](optional/leetcode-python.md)

@@ -9,7 +9,7 @@ One planned hour of learning, with its task decided beforehand. There are five a
 _Avoid_: study time, block
 
 **Study session** (📖):
-A dedicated 1-hour session for learning a brand-new domain: reading or watching curated material (≤ 45 minutes) and running or tweaking a guided example (15–20 minutes), with no pressure to build from scratch yet.
+A dedicated 1-hour session for learning a brand-new domain. For technical domains, it must be **code-first**: coding along with a working build video, or cloning, running, and modifying a real reference repo or notebook (≤ 45 minutes of training plus 15–20 minutes running/extending code) — never text-only prose or bare library API docs. Non-code templates are allowed only for customer discovery and governance sessions.
 _Avoid_: reading day, passive study
 
 **Hand session** (✋):
